@@ -1,0 +1,11 @@
+name = "NP_Undecidable"
+defaultTargets = ["NP_Undecidable"]
+leanOptions = [{ name = "autoImplicit", value = false }]
+
+[[lean_lib]]
+name = "NP_Undecidable"
+
+[[require]]
+name = "Foundation"
+git = "https://github.com/FormalizedFormalLogic/Foundation"
+rev = "956c5a2fa87d32244c9b7595b8a76c5aa4ad4769"
